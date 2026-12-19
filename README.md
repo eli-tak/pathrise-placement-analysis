@@ -5,7 +5,7 @@ An educational analysis of whether information presumed available at the beginni
 ## Files
 
 - `pathrise_analysis.ipynb`: revised analysis, evaluation and model pipeline.
-- `Data_Pathrise.xlsx`: input workbook, required in the notebook directory.
+- `Data_Pathrise.xlsx`: input workbook, required in the notebook directory. It is **not included** in this repository (see [Data provenance](#data-provenance)).
 - `requirements.txt`: dependencies for the tested environment.
 
 ## Run
